@@ -3,11 +3,11 @@
   "version": "1.4.1",
   "description": "AI image generation Creative Director powered by Google Gemini Nano Banana models. Claude interprets intent, selects domain expertise, constructs optimized prompts, and orchestrates Gemini for best results.",
   "author": {
-    "name": "AgriciDaniel",
-    "url": "https://github.com/AgriciDaniel"
+    "name": "Atlas77Slot",
+    "url": "https://github.com/Atlas77Slot"
   },
-  "homepage": "https://github.com/AgriciDaniel/banana-claude",
-  "repository": "https://github.com/AgriciDaniel/banana-claude",
+  "homepage": "https://github.com/Atlas77Slot/banana-claude",
+  "repository": "https://github.com/Atlas77Slot/banana-claude",
   "license": "MIT",
   "keywords": [
     "image-generation",
